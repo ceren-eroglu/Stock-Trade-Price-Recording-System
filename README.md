@@ -55,3 +55,7 @@ Ceren Eroğlu
 Computer Engineering Student | Yaşar University
 
 November 2026
+
+## Project Documentation
+
+[View Full Project Report (PDF)](Stock-Trade-Project-Report.pdf)
